@@ -20,7 +20,7 @@
     "eslint": "8.41.0",
     "eslint-config-next": "15.5.29",
     "next": "15.5.29",
-    "postcss": "8.4.23",
+    "postcss": "8.5.23",
     "react": "18.2.0",
     "react-dom": "18.2.0",
     "tailwindcss": "3.3.2",
@@ -31,6 +31,17 @@
     "cross-spawn": "^7.1.1",
     "brace-expansion": "1.1.21",
     "braces": "3.0.3",
+    "flatted": "3.4.2",
+    "js-yaml": "4.3.2",
+    "postcss": "8.5.23",
+    "semver": "7.5.2",
+    "glob": "14.0.6",
+    "micromatch": "4.0.8",
+    "postcss-selector-parser": "6.1.5",
+    "word-wrap": "1.2.4",
+    "yaml": "2.8.3",
+    "ajv": "6.14.0",
+    "@babel/runtime": "7.26.10",
     "source-map-js": "1.2.2"
   }
 }
