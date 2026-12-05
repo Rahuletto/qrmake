@@ -27,6 +27,7 @@
     "typescript": "5.0.4"
   },
   "overrides": {
-    "shell-quote": "^1.9.0"
+    "shell-quote": "^1.9.0",
+    "cross-spawn": "^7.1.1"
   }
 }
